@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rumbo Real - Story</title>
+    <meta name="description" content="The story behind Rumbo Real travel luggage."/>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css"/>
+    <script src="i18n.js" defer></script>
+</head>
+<body>
+
+<nav class="site-nav">
+    <a href="index.html" class="nav-logo">Rumbo Real</a>
+    <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.models">Modèles</a></li>
+        <li><a href="story.html" class="active" data-i18n="nav.story">Histoire</a></li>
+        <li><a href="design.html" data-i18n="nav.design">Conception</a></li>
+        <li><a href="checkout.html" data-i18n="nav.build">Configurer</a></li>
+    </ul>
+</nav>
+
+<main class="page">
+
+    <!-- Hero — open two-column, no box wrapping the text side -->
+    <section class="container inner-hero-grid" style="padding-top:2rem;">
+        <div class="inner-copy reveal">
+            <span class="eyebrow" data-i18n="story.eyebrow_story">Histoire</span>
+            <h1 class="display display-tight"><span data-i18n="story.hero_title_1">UNE POIGNÉE CASSÉE.</span><span style="display:block;" data-i18n="story.hero_title_2">UNE MEILLEURE VALISE.</span></h1>
+            <p class="lede" data-i18n="story.hero_sub">[L'introduction de l'histoire de votre marque ici]</p>
+        </div>
+        <div class="metric-panel dark-panel reveal reveal-delay-1">
+            <span class="metric-tag" data-i18n="story.metric_tag">testé sur le terrain</span>
+            <strong>38</strong>
+            <p data-i18n="story.metric_desc">[Description de la métrique ici]</p>
+        </div>
+    </section>
+
+    <!-- Timeline — open cards, no panel wrapper -->
+    <section class="container section">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow" data-i18n="story.eyebrow_timeline">Chronologie</span>
+                <h2 class="section-title" data-i18n="story.timeline_title">La Version Courte.</h2>
+            </div>
+        </div>
+
+        <div class="timeline-grid">
+            <article class="timeline-card reveal">
+                <span class="step-pill">01</span>
+                <h3 data-i18n="story.step1_title">Casser</h3>
+                <p data-i18n="story.step_desc">[Description de l'étape]</p>
+            </article>
+            <article class="timeline-card reveal reveal-delay-1">
+                <span class="step-pill">02</span>
+                <h3 data-i18n="story.step2_title">Tester</h3>
+                <p data-i18n="story.step_desc">[Description de l'étape]</p>
+            </article>
+            <article class="timeline-card reveal reveal-delay-2">
+                <span class="step-pill">03</span>
+                <h3 data-i18n="story.step3_title">Lancer</h3>
+                <p data-i18n="story.step_desc">[Description de l'étape]</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Founder — open horizontal layout -->
+    <section class="container section">
+        <div class="founder-panel reveal">
+            <div class="founder-mark">A</div>
+            <div>
+                <span class="eyebrow" data-i18n="story.eyebrow_founder">Fondateur</span>
+                <h2 class="section-title section-title-small" data-i18n="story.founder_title">[Titre du fondateur ici]</h2>
+                <p class="section-copy wide" data-i18n="story.founder_desc">[Description du fondateur ici]</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principles — open cards -->
+    <section class="container section">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow" data-i18n="story.eyebrow_rules">Règles</span>
+                <h2 class="section-title" data-i18n="story.rules_title">Ce Qui Reste Vrai.</h2>
+            </div>
+        </div>
+
+        <div class="principles-grid">
+            <article class="principle-card reveal">
+                <span class="step-pill">A</span>
+                <h3 data-i18n="story.rule1_title">Moins de Bruit</h3>
+                <p data-i18n="story.step_desc">[Description du principe]</p>
+            </article>
+            <article class="principle-card reveal reveal-delay-1">
+                <span class="step-pill">B</span>
+                <h3 data-i18n="story.rule2_title">Durabilité Réelle</h3>
+                <p data-i18n="story.step_desc">[Description du principe]</p>
+            </article>
+            <article class="principle-card reveal reveal-delay-2">
+                <span class="step-pill">C</span>
+                <h3 data-i18n="story.rule3_title">Pas de Faux Luxe</h3>
+                <p data-i18n="story.step_desc">[Description du principe]</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Social Proof Strip -->
+    <section class="container section">
+        <div class="section-heading reveal">
+            <div>
+                <span class="eyebrow" data-i18n="social.eyebrow">Avis clients</span>
+                <h2 class="section-title" data-i18n="social.title">Ce Qu'ils Disent.</h2>
+            </div>
+            <span class="rating-badge"><span class="star-icon">★</span><span data-i18n="social.rating_label">4.5 / 5 — Note moyenne</span></span>
+        </div>
+        <div class="reviews-grid">
+            <article class="review-card reveal">
+                <div class="stars">★★★★★</div>
+                <blockquote data-i18n="social.r1_quote">"La valise a survécu à 12 vols sans la moindre égratignure."</blockquote>
+                <span class="reviewer" data-i18n="social.r1_author">Camille D. — Montréal</span>
+            </article>
+            <article class="review-card reveal reveal-delay-1">
+                <div class="stars">★★★★<span style="opacity:0.35">★</span></div>
+                <blockquote data-i18n="social.r2_quote">"Les roulettes glissent sans bruit même sur les vieux pavés européens."</blockquote>
+                <span class="reviewer" data-i18n="social.r2_author">Marc T. — Paris</span>
+            </article>
+            <article class="review-card reveal reveal-delay-2">
+                <div class="stars">★★★★★</div>
+                <blockquote data-i18n="social.r3_quote">"Rumbo Real, c'est la vraie affaire."</blockquote>
+                <span class="reviewer" data-i18n="social.r3_author">Sofia R. — Bruxelles</span>
+            </article>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container section">
+        <div class="cta-band reveal">
+            <div>
+                <span class="eyebrow eyebrow-light" data-i18n="story.eyebrow_next">Prochain Arrêt</span>
+                <h2 data-i18n="index.cta_title">Construisez la valise parfaite pour votre prochain voyage.</h2>
+            </div>
+            <a href="design.html" class="button button-light" data-i18n="btn.open_design">Ouvrir Conception</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-top">
+        <div class="footer-logo">Rumbo Real</div>
+        <ul class="footer-nav">
+            <li><a href="index.html" data-i18n="nav.models">Modèles</a></li>
+            <li><a href="story.html" data-i18n="nav.story">Histoire</a></li>
+            <li><a href="design.html" data-i18n="nav.design">Conception</a></li>
+            <li><a href="checkout.html" data-i18n="nav.build">Configurer</a></li>
+            <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <span class="rating-badge"><span class="star-icon">★</span><span>4.5 / 5</span></span>
+    </div>
+    <div class="footer-bottom">
+        <p class="footer-copy" data-i18n="footer.text">© 2026 Rumbo Real — Fondée par William Orellana, Montréal</p>
+        <div class="footer-legal">
+            <a href="index.html#legal-privacy" data-i18n="legal.privacy_title">Politique de confidentialité</a>
+            <a href="index.html#legal-terms" data-i18n="legal.cgv_title">CGV</a>
+            <a href="index.html#legal-notices" data-i18n="legal.mentions_title">Mentions légales</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

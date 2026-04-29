@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rumbo Real - Build</title>
+    <meta name="description" content="Configure and build your Rumbo Real travel case."/>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css"/>
+    <script src="i18n.js" defer></script>
+</head>
+<body class="checkout-body">
+
+<nav class="site-nav">
+    <a href="index.html" class="nav-logo">Rumbo Real</a>
+    <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.models">Modèles</a></li>
+        <li><a href="story.html" data-i18n="nav.story">Histoire</a></li>
+        <li><a href="design.html" data-i18n="nav.design">Conception</a></li>
+        <li><a href="checkout.html" class="active" data-i18n="nav.build">Configurer</a></li>
+    </ul>
+</nav>
+
+<form data-checkout-form data-base-price="299.99">
+    <main class="page">
+        <section class="container checkout-flow">
+
+            <div class="checkout-left">
+                <header class="checkout-header reveal">
+                    <span class="tag" data-i18n="build.tag">Constructeur</span>
+                    <h1 class="checkout-title" data-i18n="build.title">Construisez Votre Valise.</h1>
+                    <p class="checkout-sub" data-i18n="build.sub">[Texte d'introduction du constructeur ici]</p>
+                </header>
+
+                <!-- Step 1: Size -->
+                <div class="step reveal" id="step-size">
+                    <div class="step-label">
+                        <span class="step-num">01</span>
+                        <h2 data-i18n="build.step_size">Taille</h2>
+                    </div>
+                    <div class="pick-row pick-row-3">
+                        <label class="pick">
+                            <input class="pick-input" type="radio" name="product" checked data-label="Cabin" data-price="299.99"/>
+                            <span class="pick-face">
+                                <span class="pick-tag" data-i18n="build.size_cabin_tag">Séjours 48h</span>
+                                <strong data-i18n="index.model_cabin">Cabine</strong>
+                                <span class="pick-price">299.99 CAD</span>
+                            </span>
+                        </label>
+                        <label class="pick">
+                            <input class="pick-input" type="radio" name="product" data-label="Medium" data-price="349.99"/>
+                            <span class="pick-face">
+                                <span class="pick-tag" data-i18n="build.size_medium_tag">Voyages d'une semaine</span>
+                                <strong data-i18n="index.model_medium">Moyen</strong>
+                                <span class="pick-price">349.99 CAD</span>
+                            </span>
+                        </label>
+                        <label class="pick">
+                            <input class="pick-input" type="radio" name="product" data-label="Large" data-price="419.99"/>
+                            <span class="pick-face">
+                                <span class="pick-tag" data-i18n="build.size_large_tag">Long courrier</span>
+                                <strong data-i18n="index.model_large">Grand Format</strong>
+                                <span class="pick-price">419.99 CAD</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <hr class="divider"/>
+
+                <!-- Step 2: Color -->
+                <div class="step reveal" id="step-color">
+                    <div class="step-label">
+                        <span class="step-num">02</span>
+                        <h2 data-i18n="build.step_color">Couleur</h2>
+                    </div>
+                    <div class="pick-row pick-row-3">
+                        <label class="pick">
+                            <input class="pick-input" type="radio" name="color" checked data-label="Night Navy" data-price="0"/>
+                            <span class="pick-face">
+                                <span class="color-dot" style="background:#1a2332;"></span>
+                                <strong data-i18n="build.color_navy">Bleu Nuit</strong>
+                                <span class="pick-price" data-i18n="build.included">Inclus</span>
+                            </span>
+                        </label>
+                        <label class="pick">
+                            <input class="pick-input" type="radio" name="color" data-label="Sand Grid" data-price="0"/>
+                            <span class="pick-face">
+                                <span class="color-dot" style="background:#e8d5b7;"></span>
+                                <strong data-i18n="build.color_sand">Sable</strong>
+                                <span class="pick-price" data-i18n="build.included">Inclus</span>
+                            </span>
+                        </label>
+                        <label class="pick">
+                            <input class="pick-input" type="radio" name="color" data-label="Signal Red" data-price="0"/>
+                            <span class="pick-face">
+                                <span class="color-dot" style="background:#FF6B3D;"></span>
+                                <strong data-i18n="build.color_coral">Corail</strong>
+                                <span class="pick-price" data-i18n="build.included">Inclus</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <hr class="divider"/>
+
+                <!-- Step 3: Shipping -->
+                <div class="step reveal" id="step-shipping">
+                    <div class="step-label">
+                        <span class="step-num">03</span>
+                        <h2 data-i18n="build.step_shipping">Expédition</h2>
+                    </div>
+                    <div class="pick-row pick-row-2">
+                        <label class="pick">
+                            <input class="pick-input" type="radio" name="delivery" checked data-label="Standard / 5-8 days" data-price="0"/>
+                            <span class="pick-face">
+                                <span class="pick-tag" data-i18n="build.ship_standard_tag">Défaut</span>
+                                <strong data-i18n="build.ship_standard">Standard</strong>
+                                <span class="pick-price" data-i18n="build.ship_standard_sub">Gratuit</span>
+                            </span>
+                        </label>
+                        <label class="pick">
+                            <input class="pick-input" type="radio" name="delivery" data-label="Express / 2-3 days" data-price="29.99"/>
+                            <span class="pick-face">
+                                <span class="pick-tag" data-i18n="build.ship_express_tag">Prioritaire</span>
+                                <strong data-i18n="build.ship_express">Express</strong>
+                                <span class="pick-price" data-i18n="build.ship_express_sub">+29.99 CAD</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <hr class="divider"/>
+
+                <!-- Step 4: Details -->
+                <div class="step reveal" id="step-details">
+                    <div class="step-label">
+                        <span class="step-num">04</span>
+                        <h2 data-i18n="build.step_details">Détails</h2>
+                    </div>
+                    <div class="input-row">
+                        <label class="input-field">
+                            <span data-i18n="build.form_name">Nom</span>
+                            <input type="text" data-i18n-placeholder="build.form_name_placeholder" placeholder="Votre nom"/>
+                        </label>
+                        <label class="input-field">
+                            <span data-i18n="build.form_email">E-mail</span>
+                            <input type="email" data-i18n-placeholder="build.form_email_placeholder" placeholder="vous@exemple.com"/>
+                        </label>
+                    </div>
+                    <label class="input-field">
+                        <span data-i18n="build.form_address">Adresse de livraison</span>
+                        <input type="text" data-i18n-placeholder="build.form_address_placeholder" placeholder="Rue, ville, province"/>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Sidebar summary -->
+            <aside class="checkout-aside reveal reveal-delay-2">
+                <div class="aside-sticky">
+                    <span class="aside-kicker" data-i18n="build.aside_live">Total en direct</span>
+                    <h2 class="aside-product" data-summary-product data-i18n-key="index.model_cabin" data-i18n="index.model_cabin">Cabine</h2>
+                    <p class="aside-color" data-summary-color data-i18n-key="build.color_navy" data-i18n="build.color_navy">Bleu Nuit</p>
+                    <div class="aside-price" data-summary-price>299.99 CAD</div>
+                    <p class="aside-delivery" data-summary-delivery data-i18n-key="build.ship_standard" data-i18n="build.ship_standard">Standard / 5-8 jours</p>
+
+                    <div class="aside-divider"></div>
+
+                    <div class="aside-line">
+                        <div><strong data-i18n="build.aside_size">Taille</strong><span data-summary-product data-i18n-key="index.model_cabin" data-i18n="index.model_cabin">Cabine</span></div>
+                        <span data-summary-price>299.99 CAD</span>
+                    </div>
+                    <div class="aside-line">
+                        <div><strong data-i18n="build.aside_color">Couleur</strong><span data-summary-color data-i18n-key="build.color_navy" data-i18n="build.color_navy">Bleu Nuit</span></div>
+                        <span data-summary-color-price data-i18n="build.included">Inclus</span>
+                    </div>
+                    <div class="aside-line">
+                        <div><strong data-i18n="build.aside_shipping">Expédition</strong><span data-summary-delivery data-i18n-key="build.ship_standard" data-i18n="build.ship_standard">Standard / 5-8 jours</span></div>
+                        <span data-summary-delivery-price data-i18n="build.included">Inclus</span>
+                    </div>
+
+                    <div class="aside-total">
+                        <strong data-i18n="build.aside_total">Total</strong>
+                        <span data-summary-total>299.99 CAD</span>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--lg aside-btn" data-i18n="build.btn_confirm">Confirmer</button>
+                    <p class="aside-note" data-i18n="build.aside_note">[Note de commande ici]</p>
+                </div>
+            </aside>
+
+        </section>
+    </main>
+</form>
+
+<footer class="site-footer">
+    <div class="footer-top">
+        <div class="footer-logo">Rumbo Real</div>
+        <ul class="footer-nav">
+            <li><a href="index.html" data-i18n="nav.models">Modèles</a></li>
+            <li><a href="story.html" data-i18n="nav.story">Histoire</a></li>
+            <li><a href="design.html" data-i18n="nav.design">Conception</a></li>
+            <li><a href="checkout.html" data-i18n="nav.build">Configurer</a></li>
+            <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <span class="rating-badge"><span class="star-icon">★</span><span>4.5 / 5</span></span>
+    </div>
+    <div class="footer-bottom">
+        <p class="footer-copy" data-i18n="footer.text">© 2026 Rumbo Real — Fondée par William Orellana, Montréal</p>
+        <div class="footer-legal">
+            <a href="index.html#legal-privacy" data-i18n="legal.privacy_title">Politique de confidentialité</a>
+            <a href="index.html#legal-terms" data-i18n="legal.cgv_title">CGV</a>
+            <a href="index.html#legal-notices" data-i18n="legal.mentions_title">Mentions légales</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

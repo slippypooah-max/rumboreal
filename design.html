@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rumbo Real - Design</title>
+    <meta name="description" content="Design philosophy behind Rumbo Real travel cases."/>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css"/>
+    <script src="i18n.js" defer></script>
+</head>
+<body>
+
+<nav class="site-nav">
+    <a href="index.html" class="nav-logo">Rumbo Real</a>
+    <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.models">Modèles</a></li>
+        <li><a href="story.html" data-i18n="nav.story">Histoire</a></li>
+        <li><a href="design.html" class="active" data-i18n="nav.design">Conception</a></li>
+        <li><a href="checkout.html" data-i18n="nav.build">Configurer</a></li>
+    </ul>
+</nav>
+
+<main class="page">
+
+    <!-- Hero — suitcase visual on left (dark), text on right (open) -->
+    <section class="container design-hero-grid" style="padding-top:2rem;">
+        <div class="dark-panel design-visual reveal">
+            <div class="flight-chip" data-i18n="design.chip">test de matériau / 02</div>
+            <div class="suitcase-art suitcase-art--sand" style="width:min(88%,310px);">
+                <span class="suitcase-handle"></span>
+                <span class="suitcase-band"></span>
+                <span class="suitcase-badge">RR</span>
+                <span class="wheel wheel-left"></span>
+                <span class="wheel wheel-right"></span>
+            </div>
+            <div class="spec-inline">
+                <div>
+                    <strong data-i18n="design.spec1_val">2.8kg</strong>
+                    <span data-i18n="design.spec1_sub">coque cabine</span>
+                </div>
+                <div>
+                    <strong data-i18n="design.spec2_val">TSA</strong>
+                    <span data-i18n="design.spec2_sub">serrure intégrée</span>
+                </div>
+                <div>
+                    <strong data-i18n="design.spec3_val">360°</strong>
+                    <span data-i18n="design.spec3_sub">roues silencieuses</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="inner-copy reveal reveal-delay-1">
+            <span class="eyebrow" data-i18n="design.eyebrow_design">Conception</span>
+            <h1 class="display display-tight"><span data-i18n="design.hero_title_1">FORME NETTE.</span><span style="display:block;" data-i18n="design.hero_title_2">ZÉRO SUPERFLU.</span></h1>
+            <p class="lede" data-i18n="design.hero_sub">[Votre philosophie de conception ici]</p>
+            <div class="swatch-row">
+                <span class="swatch swatch-navy"></span>
+                <span class="swatch swatch-sand"></span>
+                <span class="swatch swatch-red"></span>
+            </div>
+            <div class="hero-actions">
+                <a href="checkout.html" class="button" data-i18n="btn.build_yours">Configurer</a>
+                <a href="story.html" class="button button-alt" data-i18n="btn.read_story">Lire l'Histoire</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details — open cards -->
+    <section class="container section">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow" data-i18n="design.eyebrow_details">Détails</span>
+                <h2 class="section-title" data-i18n="design.details_title">Chaque Chose a Son Rôle.</h2>
+            </div>
+        </div>
+
+        <div class="detail-grid">
+            <article class="detail-card reveal">
+                <span class="detail-tag" data-i18n="design.tag_shell">coque</span>
+                <h3 data-i18n="design.det1_title">Extérieur Rigide.</h3>
+                <p data-i18n="design.det_desc">[Description du détail]</p>
+            </article>
+            <article class="detail-card reveal reveal-delay-1">
+                <span class="detail-tag" data-i18n="design.tag_frame">cadre</span>
+                <h3 data-i18n="design.det2_title">Bords Nets.</h3>
+                <p data-i18n="design.det_desc">[Description du détail]</p>
+            </article>
+            <article class="detail-card reveal reveal-delay-2">
+                <span class="detail-tag" data-i18n="design.tag_motion">mouvement</span>
+                <h3 data-i18n="design.det3_title">Roulement Silencieux.</h3>
+                <p data-i18n="design.det_desc">[Description du détail]</p>
+            </article>
+            <article class="detail-card reveal reveal-delay-3">
+                <span class="detail-tag" data-i18n="design.tag_inside">intérieur</span>
+                <h3 data-i18n="design.det4_title">Juste Assez de Structure.</h3>
+                <p data-i18n="design.det_desc">[Description du détail]</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Process — open cards (1 dark, 2 light) -->
+    <section class="container section">
+        <div class="process-grid">
+            <article class="process-card process-card-dark reveal">
+                <span class="step-pill">01</span>
+                <h3 data-i18n="design.process1">Esquisser Vite</h3>
+                <p data-i18n="design.process_desc">[Description du processus]</p>
+            </article>
+            <article class="process-card reveal reveal-delay-1">
+                <span class="step-pill">02</span>
+                <h3 data-i18n="design.process2">Tester Durement</h3>
+                <p data-i18n="design.process_desc">[Description du processus]</p>
+            </article>
+            <article class="process-card reveal reveal-delay-2">
+                <span class="step-pill">03</span>
+                <h3 data-i18n="design.process3">Couper l'Excès</h3>
+                <p data-i18n="design.process_desc">[Description du processus]</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="container section">
+        <div class="cta-band reveal">
+            <div>
+                <span class="eyebrow eyebrow-light" data-i18n="design.eyebrow_build">Créer Ensuite</span>
+                <h2 data-i18n="index.cta_title">Construisez la valise parfaite pour votre prochain voyage.</h2>
+            </div>
+            <a href="checkout.html" class="button button-light" data-i18n="btn.open_builder">Ouvrir Configurer</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-top">
+        <div class="footer-logo">Rumbo Real</div>
+        <ul class="footer-nav">
+            <li><a href="index.html" data-i18n="nav.models">Modèles</a></li>
+            <li><a href="story.html" data-i18n="nav.story">Histoire</a></li>
+            <li><a href="design.html" data-i18n="nav.design">Conception</a></li>
+            <li><a href="checkout.html" data-i18n="nav.build">Configurer</a></li>
+            <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <span class="rating-badge"><span class="star-icon">★</span><span>4.5 / 5</span></span>
+    </div>
+    <div class="footer-bottom">
+        <p class="footer-copy" data-i18n="footer.text">© 2026 Rumbo Real — Fondée par William Orellana, Montréal</p>
+        <div class="footer-legal">
+            <a href="index.html#legal-privacy" data-i18n="legal.privacy_title">Politique de confidentialité</a>
+            <a href="index.html#legal-terms" data-i18n="legal.cgv_title">CGV</a>
+            <a href="index.html#legal-notices" data-i18n="legal.mentions_title">Mentions légales</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

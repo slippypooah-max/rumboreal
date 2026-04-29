@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rumbo Real - Travel Gear</title>
+    <meta name="description"
+        content="Bagages de voyage audacieux aux lignes épurées et roulement silencieux. Conçus pour de vrais voyages." />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="i18n.js" defer></script>
+</head>
+
+<body>
+
+    <nav class="site-nav" id="main-nav">
+        <a href="index.html" class="nav-logo">Rumbo Real</a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active" data-i18n="nav.models">Modèles</a></li>
+            <li><a href="story.html" data-i18n="nav.story">Histoire</a></li>
+            <li><a href="design.html" data-i18n="nav.design">Conception</a></li>
+            <li><a href="checkout.html" data-i18n="nav.build">Configurer</a></li>
+        </ul>
+    </nav>
+
+    <main class="page">
+
+        <!-- HERO — full width, gradient mesh background -->
+        <section class="hero" id="hero">
+            <div class="hero-glow hero-glow--1"></div>
+            <div class="hero-glow hero-glow--2"></div>
+            <div class="hero-glow hero-glow--3"></div>
+
+            <div class="hero-inner reveal">
+                <span class="tag" data-i18n="index.hero_tag">Collection 2026</span>
+                <h1 class="hero-title"><span data-i18n="index.hero_title_1">VOYAGE LÉGER,</span><br /><span
+                        style="display:block;" data-i18n="index.hero_title_2">ARRIVE FORT.</span></h1>
+                <p class="hero-sub" data-i18n="index.hero_sub">[Votre slogan ici]</p>
+                <div class="hero-actions">
+                    <a href="checkout.html" class="btn btn--primary" id="hero-cta"
+                        data-i18n="btn.build_yours">Configurer</a>
+                    <a href="design.html" class="btn btn--ghost" id="hero-secondary" data-i18n="btn.see_design">Voir
+                        Conception</a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal reveal-delay-1">
+                <div class="suitcase-art suitcase-art--coral">
+                    <span class="suitcase-handle"></span>
+                    <span class="suitcase-band"></span>
+                    <span class="suitcase-badge">RR</span>
+                    <span class="wheel wheel-left"></span>
+                    <span class="wheel wheel-right"></span>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat reveal reveal-delay-1"><strong>3</strong><span
+                        data-i18n="index.stat_sizes">Tailles</span></div>
+                <div class="stat reveal reveal-delay-2"><strong>5A</strong><span
+                        data-i18n="index.stat_cover">Garantie</span></div>
+                <div class="stat reveal reveal-delay-3"><strong>360°</strong><span
+                        data-i18n="index.stat_wheels">Roues</span></div>
+            </div>
+        </section>
+
+        <!-- TICKER -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span data-i18n="index.ticker_hard">Coque Rigide</span><span>•</span>
+                <span data-i18n="index.ticker_quiet">Roulement Silencieux</span><span>•</span>
+                <span data-i18n="index.ticker_tsa">Serrure TSA</span><span>•</span>
+                <span data-i18n="index.ticker_cover">Garantie 5 Ans</span><span>•</span>
+                <span data-i18n="index.ticker_hard">Coque Rigide</span><span>•</span>
+                <span data-i18n="index.ticker_quiet">Roulement Silencieux</span><span>•</span>
+                <span data-i18n="index.ticker_tsa">Serrure TSA</span><span>•</span>
+                <span data-i18n="index.ticker_cover">Garantie 5 Ans</span><span>•</span>
+                <span data-i18n="index.ticker_hard">Coque Rigide</span><span>•</span>
+                <span data-i18n="index.ticker_quiet">Roulement Silencieux</span><span>•</span>
+                <span data-i18n="index.ticker_tsa">Serrure TSA</span><span>•</span>
+                <span data-i18n="index.ticker_cover">Garantie 5 Ans</span><span>•</span>
+            </div>
+        </div>
+
+        <!-- MODELS -->
+        <section class="section" id="models">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="tag" data-i18n="index.models_tag">Gamme Essentielle</span>
+                    <h2 class="section-title" data-i18n="index.models_title">Trois Tailles.</h2>
+                </div>
+
+                <div class="models-row">
+                    <article class="model-card reveal" id="model-cabin">
+                        <div class="model-visual">
+                            <div class="suitcase-art suitcase-art--sand suitcase-art--sm">
+                                <span class="suitcase-handle"></span>
+                                <span class="suitcase-band"></span>
+                                <span class="suitcase-badge">01</span>
+                                <span class="wheel wheel-left"></span>
+                                <span class="wheel wheel-right"></span>
+                            </div>
+                        </div>
+                        <div class="model-info">
+                            <span class="model-code">01 / cabin</span>
+                            <h3 data-i18n="index.model_cabin">Cabine</h3>
+                            <p data-i18n="index.model_desc">[Brève description]</p>
+                        </div>
+                        <div class="model-bottom">
+                            <strong class="model-price">299.99 CAD</strong>
+                            <a href="checkout.html" class="model-link" data-i18n="index.model_link">Configurer →</a>
+                        </div>
+                    </article>
+
+                    <article class="model-card model-card--featured reveal reveal-delay-1" id="model-medium">
+                        <div class="model-visual">
+                            <div class="suitcase-art suitcase-art--coral suitcase-art--md">
+                                <span class="suitcase-handle"></span>
+                                <span class="suitcase-band"></span>
+                                <span class="suitcase-badge">02</span>
+                                <span class="wheel wheel-left"></span>
+                                <span class="wheel wheel-right"></span>
+                            </div>
+                        </div>
+                        <div class="model-info">
+                            <span class="model-code">02 / weekender</span>
+                            <h3 data-i18n="index.model_medium">Moyen</h3>
+                            <p data-i18n="index.model_desc">[Brève description]</p>
+                        </div>
+                        <div class="model-bottom">
+                            <strong class="model-price">349.99 CAD</strong>
+                            <a href="checkout.html" class="model-link" data-i18n="index.model_link">Configurer →</a>
+                        </div>
+                    </article>
+
+                    <article class="model-card reveal reveal-delay-2" id="model-large">
+                        <div class="model-visual">
+                            <div class="suitcase-art suitcase-art--navy suitcase-art--lg">
+                                <span class="suitcase-handle"></span>
+                                <span class="suitcase-band"></span>
+                                <span class="suitcase-badge">03</span>
+                                <span class="wheel wheel-left"></span>
+                                <span class="wheel wheel-right"></span>
+                            </div>
+                        </div>
+                        <div class="model-info">
+                            <span class="model-code">03 / long haul</span>
+                            <h3 data-i18n="index.model_large">Grand Format</h3>
+                            <p data-i18n="index.model_desc">[Brève description]</p>
+                        </div>
+                        <div class="model-bottom">
+                            <strong class="model-price">419.99 CAD</strong>
+                            <a href="checkout.html" class="model-link" data-i18n="index.model_link">Configurer →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- BENTO BENEFITS -->
+        <section class="section" id="benefits">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="tag" data-i18n="index.benefits_tag">Pourquoi Différent</span>
+                    <h2 class="section-title" data-i18n="index.benefits_title">Conçu Comme Un Outil.</h2>
+                </div>
+
+                <div class="bento">
+                    <article class="bento-card bento-card--wide bento-card--coral reveal" id="benefit-wheels">
+                        <span class="bento-label" data-i18n="index.benefit_wheels_label">Roues Silencieuses</span>
+                        <h3 data-i18n="index.benefit_title">[Titre ici]</h3>
+                        <p data-i18n="index.benefit_desc">[Description ici]</p>
+                    </article>
+                    <article class="bento-card bento-card--yellow reveal reveal-delay-1" id="benefit-shell">
+                        <span class="bento-label" data-i18n="index.benefit_shell_label">Coque Rigide</span>
+                        <h3 data-i18n="index.benefit_title">[Titre ici]</h3>
+                        <p data-i18n="index.benefit_desc">[Description ici]</p>
+                    </article>
+                    <article class="bento-card bento-card--teal reveal reveal-delay-2" id="benefit-tsa">
+                        <span class="bento-label" data-i18n="index.benefit_tsa_label">Serrure TSA</span>
+                        <h3 data-i18n="index.benefit_title">[Titre ici]</h3>
+                        <p data-i18n="index.benefit_desc">[Description ici]</p>
+                    </article>
+                    <article class="bento-card bento-card--dark reveal reveal-delay-3" id="benefit-cover">
+                        <span class="bento-label" data-i18n="index.benefit_cover_label">Garantie 5 Ans</span>
+                        <h3 data-i18n="index.benefit_title">[Titre ici]</h3>
+                        <p data-i18n="index.benefit_desc">[Description ici]</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" id="final-cta">
+            <div class="container">
+                <div class="cta-block reveal">
+                    <div class="cta-inner">
+                        <span class="tag tag--light" data-i18n="index.cta_tag">Prêt ?</span>
+                        <h2 class="cta-title" data-i18n="index.cta_title">Construisez la valise parfaite pour votre
+                            prochain voyage.</h2>
+                        <a href="checkout.html" class="btn btn--primary btn--lg" id="cta-build"
+                            data-i18n="btn.start_build">Commencer</a>
+                    </div>
+                    <div class="cta-glow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOCIAL PROOF -->
+        <section class="section" id="reviews">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="tag" data-i18n="social.eyebrow">Avis clients</span>
+                        <h2 class="section-title" data-i18n="social.title">Ce Qu'ils Disent.</h2>
+                    </div>
+                    <span class="rating-badge">
+                        <span class="star-icon">★</span>
+                        <span data-i18n="social.rating_label">4.5 / 5 — Note moyenne</span>
+                    </span>
+                </div>
+                <div class="reviews-grid">
+                    <article class="review-card reveal">
+                        <div class="stars">★★★★★</div>
+                        <blockquote data-i18n="social.r1_quote">"La valise a survécu à 12 vols sans la moindre
+                            égratignure. Jamais vu ça."</blockquote>
+                        <span class="reviewer" data-i18n="social.r1_author">Camille D. — Montréal</span>
+                    </article>
+                    <article class="review-card reveal reveal-delay-1">
+                        <div class="stars">★★★★<span style="opacity:0.35">★</span></div>
+                        <blockquote data-i18n="social.r2_quote">"Les roulettes glissent sans bruit même sur les vieux
+                            pavés européens. Bluffant."</blockquote>
+                        <span class="reviewer" data-i18n="social.r2_author">Marc T. — Paris</span>
+                    </article>
+                    <article class="review-card reveal reveal-delay-2">
+                        <div class="stars">★★★★★</div>
+                        <blockquote data-i18n="social.r3_quote">"J'ai enfin une valise à ma taille et à mon budget.
+                            Rumbo Real, c'est la vraie affaire."</blockquote>
+                        <span class="reviewer" data-i18n="social.r3_author">Sofia R. — Bruxelles</span>
+                    </article>
+                </div>
+                <div class="section-header reveal" style="margin-top:3rem; margin-bottom:0;">
+                    <span class="eyebrow" data-i18n="social.partners_eyebrow">Certifiée &amp; distribuée par</span>
+                </div>
+                <div class="partner-logos reveal">
+                    <span class="partner-logo">TSA Approved</span>
+                    <span class="partner-logo">IATA Compliant</span>
+                    <span class="partner-logo">ISO 9001</span>
+                    <span class="partner-logo">Air Canada Partner</span>
+                    <span class="partner-logo">Certifié Canada</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="tag" data-i18n="contact.eyebrow">Contact</span>
+                        <h2 class="section-title" data-i18n="contact.title">On Est Là.</h2>
+                    </div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <div class="contact-item">
+                            <strong data-i18n="contact.email_label">Courriel</strong>
+                            <a href="mailto:bonjour@rumboreal.com">bonjour@rumboreal.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong data-i18n="contact.phone_label">Téléphone</strong>
+                            <a href="tel:+15141234567">+1 (514) 123-4567</a>
+                        </div>
+                        <div class="contact-item">
+                            <strong data-i18n="contact.address_label">Adresse</strong>
+                            <span data-i18n="contact.address_val">1234 Rue du Voyage, Montréal, QC H2X 1Y4</span>
+                        </div>
+                        <div class="contact-item">
+                            <strong data-i18n="contact.social_label">Réseaux sociaux</strong>
+                            <div class="social-links">
+                                <a href="#" class="social-link">Instagram</a>
+                                <a href="#" class="social-link">Facebook</a>
+                                <a href="#" class="social-link">TikTok</a>
+                                <a href="#" class="social-link">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-card reveal reveal-delay-1">
+                        <input type="text" data-i18n-placeholder="contact.form_name" placeholder="Votre nom" />
+                        <input type="email" data-i18n-placeholder="contact.form_email" placeholder="Votre courriel" />
+                        <textarea data-i18n-placeholder="contact.form_msg" placeholder="Votre message"></textarea>
+                        <a href="#" class="btn btn--primary" data-i18n="contact.form_btn">Envoyer</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEGAL -->
+        <section class="section" id="legal">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="tag" data-i18n="legal.eyebrow">Légal</span>
+                        <h2 class="section-title" data-i18n="legal.title">Transparence Totale.</h2>
+                    </div>
+                </div>
+                <div class="legal-grid">
+                    <a href="#legal-privacy" class="legal-card reveal" id="legal-privacy">
+                        <div class="legal-card-icon">🔒</div>
+                        <h3 data-i18n="legal.privacy_title">Politique de confidentialité</h3>
+                        <p data-i18n="legal.privacy_desc">Comment nous collectons et protégeons vos données
+                            personnelles.</p>
+                        <ul class="legal-list">
+                            <li data-i18n="legal.privacy_item1">Données collectées: nom, email, téléphone, adresse de livraison et historique de commande.</li>
+                            <li data-i18n="legal.privacy_item2">Paiements traités par des prestataires certifiés PCI; nous ne stockons pas le numéro complet de carte.</li>
+                            <li data-i18n="legal.privacy_item3">Conservation: 7 ans pour factures et obligations comptables; 24 mois pour demandes SAV.</li>
+                            <li data-i18n="legal.privacy_item4">Vos droits: accès, correction ou suppression via bonjour@rumboreal.com.</li>
+                        </ul>
+                    </a>
+                    <a href="#legal-terms" class="legal-card reveal reveal-delay-1" id="legal-terms">
+                        <div class="legal-card-icon">📋</div>
+                        <h3 data-i18n="legal.cgv_title">Conditions générales de vente</h3>
+                        <p data-i18n="legal.cgv_desc">Modalités d'achat, retours et garanties.</p>
+                        <ul class="legal-list">
+                            <li data-i18n="legal.cgv_item1">Prix en CAD, taxes et frais de livraison affichés avant confirmation.</li>
+                            <li data-i18n="legal.cgv_item2">Délais indicatifs: 3-8 jours ouvrables au Canada; 5-12 jours ouvrables aux États-Unis.</li>
+                            <li data-i18n="legal.cgv_item3">Retours sous 30 jours si produit non utilisé, avec étiquette de retour fournie.</li>
+                            <li data-i18n="legal.cgv_item4">Garantie limitée 5 ans sur défauts de fabrication; usure normale et dommages compagnies aériennes exclus.</li>
+                        </ul>
+                    </a>
+                    <a href="#legal-notices" class="legal-card reveal reveal-delay-2" id="legal-notices">
+                        <div class="legal-card-icon">🏢</div>
+                        <h3 data-i18n="legal.mentions_title">Mentions légales</h3>
+                        <p data-i18n="legal.mentions_desc">Informations légales sur la société Rumbo Real.</p>
+                        <ul class="legal-list">
+                            <li data-i18n="legal.mentions_item1">Éditeur: Rumbo Real Inc., Montréal, Québec, Canada.</li>
+                            <li data-i18n="legal.mentions_item2">Contact légal: bonjour@rumboreal.com, +1 (514) 123-4567.</li>
+                            <li data-i18n="legal.mentions_item3">Tous textes, visuels et marques Rumbo Real sont protégés par le droit applicable.</li>
+                            <li data-i18n="legal.mentions_item4">Dernière mise à jour des politiques: 14 avril 2026.</li>
+                        </ul>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer" id="footer">
+        <div class="footer-top">
+            <div class="footer-logo">Rumbo Real</div>
+            <ul class="footer-nav">
+                <li><a href="index.html" data-i18n="nav.models">Modèles</a></li>
+                <li><a href="story.html" data-i18n="nav.story">Histoire</a></li>
+                <li><a href="design.html" data-i18n="nav.design">Conception</a></li>
+                <li><a href="checkout.html" data-i18n="nav.build">Configurer</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <span class="rating-badge">
+                <span class="star-icon">★</span>
+                <span>4.5 / 5</span>
+            </span>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">© 2026 Rumbo Real — Fondée par William Orellana, Montréal</p>
+            <div class="footer-legal">
+                <a href="#legal-privacy" data-i18n="legal.privacy_title">Politique de confidentialité</a>
+                <a href="#legal-terms" data-i18n="legal.cgv_title">CGV</a>
+                <a href="#legal-notices" data-i18n="legal.mentions_title">Mentions légales</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
